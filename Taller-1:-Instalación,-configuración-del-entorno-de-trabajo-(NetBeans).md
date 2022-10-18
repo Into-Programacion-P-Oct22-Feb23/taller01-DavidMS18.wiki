@@ -1,4 +1,4 @@
-PROCESO INSTALACION NetBeans
+**PROCESO INSTALACION NETBEANS**
  
 1._Abrimos nuestro navegador y buscamos la pagina de Apache NetBeans_
 ![image](https://user-images.githubusercontent.com/115740484/196534878-73ef38bc-8123-451f-9873-27ef1c4e7812.png)
