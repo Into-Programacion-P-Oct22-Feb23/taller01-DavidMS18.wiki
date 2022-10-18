@@ -1,4 +1,4 @@
-PROCESO DE INSTALACION PYTHON
+**PROCESO DE INSTALACION PYTHON**
 
 1._Abrimos nuestro navegador y buscamos la pagina de Phyton donde seleccionaremos el primer resultado_
 ![image](https://user-images.githubusercontent.com/115740484/196540039-0ac51984-6df5-49f1-bbe8-543e9a2db7c8.png)
